@@ -15,6 +15,7 @@ A collection of hands-on Jupyter notebooks documenting my practice with the core
 | SciPy & statsmodels | [Statistical Inference and Optimisation for Quantitative Research](scipy_tutorial/scipy_quantitative_finance_mastery_guide.ipynb) | Synthetic research data, one-sample and paired hypothesis tests, HAC and factor-regression inference, and constrained portfolio optimisation. |
 | Scikit-learn | [Scikit-learn Functions Mastery Guide](sklearn_tutorial/sklearn_functions_mastery_guide.ipynb) | Pipelines, PCA, clustering, probabilistic regimes, XGBoost integration, and time-series-aware validation. |
 | PyTorch      | [Deep Neural Networks](pytorch_tutorial/pytorch_deep_neural_networks_mastery_guide.ipynb)             | Configurable neural networks, training loops, regularisation, early stopping, and hyperparameter tuning.                         |
+| Keras | [Multivariate Time-Series Nowcasting](keras_tutorial/keras_time_series_mastery_guide.ipynb) | Asynchronous signals, raw/PCA/learned feature preparation, Dense and LSTM models, monthly Optuna tuning, stability checks, and model persistence. |
 
 ## Repository scope
 
